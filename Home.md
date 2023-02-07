@@ -46,7 +46,3 @@ Several stuff already installed. Should we install multi-user stuff or each user
 * Anaconda (installed? Anaconda Navigator is, but `conda` is not available for me - should we install it? multi-user setup - https://ostechnix.com/how-to-install-anaconda-on-linux/, probably install to /opt/anaconda3)
 * Tensorflow 2.3.0 (only for me?)
 	* Check with `python3 -c 'import tensorflow as tf; print(tf.version.VERSION)'`
-* Keras ?
-* R & RStudio ?
-* Spleeter ?
-* Whisper ?
