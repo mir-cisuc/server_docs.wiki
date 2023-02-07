@@ -1,5 +1,3 @@
-<img src="https://github.com/mir-cisuc/docs/raw/main/img/mir-cisuc.png?raw=true" align="right" alt="MIR @ CISUC logo" width="125">
-
 Thanks to FCT and other funding sources, our research group has access to an high-performance GPU/Deep Learning server to run complex computations. The server can be used by researchers, but please note that it is **shared between users** (MIR/MER and Health Informatics). Follow the defined netiquette rules.
 
 # Netiquette Rules
