@@ -22,7 +22,7 @@ Some of the obvious rules are:
 * RAM: 320 GB DDR4 (`sudo lshw -short -C memory`)
   * 8 x 32GiB DIMM DDR4 Synchronous 2666 MHz (0.4 ns)
   * 2 x 32GiB DIMM DDR4 Synchronous 3200 MHz (0.3 ns)
-* GPUs: 8 installed but 1 is currently offline (`lspci | grep -i --color 'vga\|3d\|2d'` and `nvidia-smi`)
+* GPUs: 8 installed (`lspci | grep -i --color 'vga\|3d\|2d'` and `nvidia-smi`)
   * 5 x NVIDIA RTX A5000 24GB GDDR6
      * 8192 CUDA Cores ; 24GB GDDR6 ; 27.8 TFLOPS
   * 3 x NVIDIA Quadro P5000 16GB GDDR5X
