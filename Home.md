@@ -41,6 +41,3 @@ Several stuff already installed. Should we install multi-user stuff or each user
   * Can be used also via SSH just to run scripts (explain how here?)
   * MATLAB R2014b is also installed (`ll /usr/local/bin/matlab_r2014b`)
 * Python 3.8
-* Anaconda (installed? Anaconda Navigator is, but `conda` is not available for me - should we install it? multi-user setup - https://ostechnix.com/how-to-install-anaconda-on-linux/, probably install to /opt/anaconda3)
-* Tensorflow 2.3.0 (only for me?)
-	* Check with `python3 -c 'import tensorflow as tf; print(tf.version.VERSION)'`
