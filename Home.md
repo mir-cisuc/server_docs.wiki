@@ -1,7 +1,6 @@
 Thanks to FCT and other funding sources, our research group has access to an high-performance GPU/Deep Learning server to run complex computations. The server can be used by researchers, but please note that it is **shared between users** (MIR/MER and Health Informatics). Follow the defined netiquette rules.
 
 # Netiquette Rules
-Some of the obvious rules are:
 1. Do not hoard resources for your tasks (GPUs / Memory / CPU cores)
 	* General rule is to use 1 GPU per user and a reasonable number of CPU cores
 	* If you need more, at least warn your colleagues (Skype group) and try to give an estimate (how much and for how long?)
